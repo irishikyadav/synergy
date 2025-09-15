@@ -190,7 +190,7 @@ export default function App() {
           </div>
           <div className="h-auto  grid place-items-center">
             <img
-              src="./images/Customer relationship management-rafiki.svg"
+              src="/images/Customer relationship management-rafiki.svg"
               alt="CRM"
               className="w-full max-w-sm mx-auto"
             />
@@ -286,7 +286,7 @@ export default function App() {
         <div className="max-w-2xl mx-auto rounded-3xl border border-gray-200 dark:border-gray-700 p-8 text-center  shadow-sm hover:shadow-md transition">
           <div className="h-32 w-32 mx-auto rounded-full border-4 border-gradient-to-r from-blue-800 to-cyan-400 bg-gray-100 grid place-items-center text-gray-400">
             {/* Replace with actual photo */}
-            <img src="./images/Do not enter sign-bro.svg" alt="" srcset="" />
+            <img src="/images/Do not enter sign-bro.svg" alt="" srcset="" />
           </div>
           <h3 className="mt-6 text-2xl font-bold">Vishal Singh</h3>
           <p className="text-sm text-gray-600 italic">Founder & Director</p>
@@ -345,42 +345,42 @@ export default function App() {
           <div className="mt-10 grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-6">
   <div className="h-12 flex items-center justify-center">
     <img
-      src="./images/brandbird-Dribbble-logotype.svg"
+      src="/images/brandbird-Dribbble-logotype.svg"
       alt="Google"
       className="max-h-12 object-contain"
     />
   </div>
   <div className="h-12 flex items-center justify-center">
     <img
-      src="./images/brandbird-Foursquare-logotype.svg"
+      src="/images/brandbird-Foursquare-logotype.svg"
       alt="Microsoft"
       className="max-h-12 object-contain"
     />
   </div>
   <div className="h-12 flex items-center justify-center">
     <img
-      src="./images/brandbird-Google-logotype.svg"
+      src="/images/brandbird-Google-logotype.svg"
       alt="Apple"
       className="max-h-12 object-contain"
     />
   </div>
   <div className="h-12 flex items-center justify-center">
     <img
-      src="./images/brandbird-Intercom-logotype.svg"
+      src="/images/brandbird-Intercom-logotype.svg"
       alt="Amazon"
       className="max-h-12 object-contain"
     />
   </div>
   <div className="h-12 flex items-center justify-center">
     <img
-      src="./images/brandbird-InVision-logotype.svg"
+      src="/images/brandbird-InVision-logotype.svg"
       alt="Facebook"
       className="max-h-12 object-contain"
     />
   </div>
   <div className="h-12 flex items-center justify-center">
     <img
-      src="./images/brandbird-Netflix-logotype.svg"
+      src="/images/brandbird-Netflix-logotype.svg"
       alt="Tesla"
       className="max-h-12 object-contain"
     />
